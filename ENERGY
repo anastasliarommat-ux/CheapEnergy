@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Φθηνότερο Ρεύμα &  Φυσικό Αέριο | Σύγκριση Τιμολογίων</title>
+  <meta name="description" content="Σύγκρινε τιμολόγια ρεύματος και φυσικού αερίου — βρες την καλύτερη τιμή και κέρδισε στην επόμενη χρέωση." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- JSON-LD για βασική δομημένη πληροφορία (προαιρετικό) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Φθηνό Ρεύμα & Αέριο",
+    "url": "https://example.com",
+    "logo": "https://example.com/logo.png",
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "telephone": "+30-210-0000000",
+      "contactType": "customer service",
+      "areaServed": "GR"
+    }]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <!-- Ανέβασε το δικό σου λογότυπο εδώ -->
+        <img src="https://via.placeholder.com/180x44?text=LOGO" alt="Λογότυπο" class="logo" />
+      </div>
+      <nav class="main-nav" aria-label="Κύρια Πλοήγηση">
+        <a href="#compare">Σύγκριση</a>
+        <a href="#providers">Πάροχοι</a>
+        <a href="#how">Πώς λειτουργεί</a>
+        <a href="#blog">Blog</a>
+        <a class="btn-phone" href="tel:+302100000000">Καλέστε μας</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Βρες το φθηνότερο ρεύμα και φυσικό αέριο στην Ελλάδα!</h1>
+          <p class="lead">Σύγκρινε όλους τους παρόχους και εξοικονόμησε έως και 40% στον λογαριασμό σου.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#compare">Σύγκρινε τώρα τιμολόγια</a>
+            <a class="btn btn-outline" href="tel:+302100000000">Κάλεσέ με για πληροφορίες</a>
+          </div>
+        </div>
+
+        <!-- Quick form -->
+        <aside class="quick-form" aria-labelledby="quick-form-title">
+          <h2 id="quick-form-title">Πόσo κοστίζει;</h2>
+          <form id="leadForm">
+            <div class="row">
+              <label>
+                <span>Όνομα</span>
+                <input type="text" name="name" placeholder="Όνομα" required />
+              </label>
+              <label>
+                <span>Τηλέφωνο</span>
+                <input type="tel" name="phone" placeholder="+30 69..." required />
+              </label>
+            </div>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="email@παράδειγμα.com" />
+            </label>
+
+            <label>
+              <span>Επιλογή τύπου ενέργειας</span>
+              <select name="energyType">
+                <option value="electricity">Ρεύμα</option>
+                <option value="gas">Φυσικό Αέριο</option>
+                <option value="both">Και τα δύο</option>
+              </select>
+            </label>
+
+            <div class="radio-row">
+              <label><input type="radio" name="customerType" value="residential" checked /> Ιδιώτης</label>
+              <label><input type="radio" name="customerType" value="business" /> Επιχείρηση</label>
+            </div>
+
+            <button class="btn btn-primary fullwidth" type="submit">Σύγκρινε τώρα</button>
+            <p class="muted">Ή <a href="tel:+302100000000">κάλεσέ μας</a> για άμεση βοήθεια.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="how section">
+      <div class="container">
+        <h2>Πώς λειτουργεί</h2>
+        <div class="steps">
+          <article>
+            <div class="icon">1</div>
+            <h3>Συμπληρώνεις τη φόρμα</h3>
+            <p>Μας δίνεις βασικά στοιχεία και εκτιμώμενη κατανάλωση.</p>
+          </article>
+          <article>
+            <div class="icon">2</div>
+            <h3>Συγκρίνεις παρόχους</h3>
+            <p>Σου εμφανίζουμε απλές και ξεκάθαρες επιλογές.</p>
+          </article>
+          <article>
+            <div class="icon">3</div>
+            <h3>Σε καλούμε με την καλύτερη προσφορά</h3>
+            <p>Κλείσε τη νέα σύμβαση ή ζήτα επιπλέον πληροφορίες.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON / FILTERS -->
+    <section id="compare" class="compare section">
+      <div class="container">
+        <h2>Σύγκριση τιμολογίων</h2>
+        <div class="filters">
+          <label>
+            <span>Ενέργεια</span>
+            <select id="filterEnergy">
+              <option value="electricity">Ρεύμα</option>
+              <option value="gas">Φυσικό Αέριο</option>
+              <option value="both">Και τα δύο</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Τύπος</span>
+            <select id="filterCustomer">
+              <option value="residential">Ιδιώτης</option>
+              <option value="business">Επιχείρηση</option>
+            </select>
+          </label>
+
+          <label class="slider-label">
+            <span>Ετήσια κατανάλωση (kWh / m³)</span>
+            <input id="consumptionSlider" type="range" min="500" max="20000" step="100" value="3500" />
+            <div id="consumptionValue">3500</div>
+          </label>
+
+          <button id="resetFilters" class="btn btn-outline">Επαναφορά</button>
+        </div>
+
+        <div class="table-wrap" aria-live="polite">
+          <table id="compareTable">
+            <thead>
+              <tr>
+                <th>Πάροχος</th>
+                <th>Τιμή kWh / m³</th>
+                <th>Πάγιο</th>
+                <th>Εκτίμ. Χρέωση/έτος</th>
+                <th>Ενέργεια</th>
+                <th>Ενέργειες</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- δυναμικά γέμισμα από JS -->
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROVIDERS -->
+    <section id="providers" class="providers section">
+      <div class="container">
+        <h2>Αξιόπιστοι πάροχοι</h2>
+        <div class="provider-logos">
+          <div class="logo-card">ΔΕΗ</div>
+          <div class="logo-card">ΗΡΩΝ</div>
+          <div class="logo-card">ΕΠΑ</div>
+          <div class="logo-card">Εναλλακτικός Πάροχος</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section">
+      <div class="container">
+        <h2>Μαρτυρίες πελατών</h2>
+        <div class="testi-grid">
+          <blockquote>
+            «Εύκολη και γρήγορη διαδικασία — εξοικονομήσαμε στο πρώτο λογαριασμό!» <cite>— Μαρία, Αθήνα</cite>
+          </blockquote>
+          <blockquote>
+            «Μας κάλεσαν και όλα έγιναν σωστά. Συστήνω!» <cite>— Γιάννης, Θεσσαλονίκη</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG (placeholder) -->
+    <section id="blog" class="section">
+      <div class="container">
+        <h2>Blog / Νέα</h2>
+        <p>Εδώ θα εμφανίζονται άρθρα με συμβουλές εξοικονόμησης και νέα της αγοράς.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Φθηνότερο Ρεύμα & Αέριο</strong>
+        <p>Τηλ: <a href="tel:+302100000000">+30 210 000 0000</a> • Email: <a href="mailto:info@example.com">info@example.com</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Όροι Χρήσης</a>
+        <a href="#">Πολιτική Απορρήτου</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
